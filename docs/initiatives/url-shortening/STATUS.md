@@ -22,7 +22,7 @@
 | 3-red-team | approved |  | n/a (no gate) | 2026-07-09 | 4 blockers raised / 4 resolved; PRD revised (03-red-team-report.md) |
 | 4-tech-shape (Gate 2) | approved | https://github.com/jmanuelrosa/shrnk/pull/4 | @jmanuelrosa | 2026-07-09 | Gate 2 PR merged |
 | 5-decompose | approved |  | n/a (no gate) | 2026-07-09 | 4 epics / 10 stories; R1-R9 all covered; feeds Gate 3 |
-| 6-gate-check (Gate 3) | pending |  |  |  |  |
+| 6-gate-check (Gate 3) | gate-open |  |  | 2026-07-09 | ALL PASS (10/10 stories); awaiting commit + PR |
 | 7-push-to-board | pending |  |  |  | dry-run confirm, no PR gate |
 
 ## Kill reason
