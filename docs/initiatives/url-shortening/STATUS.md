@@ -18,8 +18,8 @@
 |---|---|---|---|---|---|
 | 0-brief (Gate 0) | approved | https://github.com/jmanuelrosa/shrnk/pull/2 | @jmanuelrosa | 2026-07-09 | Gate 0 PR merged |
 | 1-research | approved |  | n/a (no gate) | 2026-07-09 | 01-research/summary.md; feeds Gate 1 |
-| 2-prd (Gate 1) | pending |  |  |  |  |
-| 3-red-team | pending |  |  |  | no gate, feeds Gate 1 |
+| 2-prd (Gate 1) | gate-open |  |  |  | awaiting commit + PR |
+| 3-red-team | approved |  | n/a (no gate) | 2026-07-09 | 4 blockers raised / 4 resolved; PRD revised (03-red-team-report.md) |
 | 4-tech-shape (Gate 2) | pending |  |  |  |  |
 | 5-decompose | pending |  |  |  | no gate, feeds Gate 3 |
 | 6-gate-check (Gate 3) | pending |  |  |  |  |
