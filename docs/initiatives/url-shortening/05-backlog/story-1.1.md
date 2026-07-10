@@ -17,7 +17,7 @@ sources: ["02-prd.md", "04-design-doc.md"]
 | PRD requirements | R2, R3, R4, R7 |
 | Size hint | L |
 | Depends on | none |
-| Board issue | PENDING (filled by /7-push-to-board) |
+| Board issue | https://github.com/jmanuelrosa/shrnk/issues/11 |
 
 <!-- Foundational slice: this is the walking skeleton the whole backlog builds on. It stands up the shared infrastructure (Bun.serve router, bun:sqlite wrapper + migration runner + the links table, /healthz) as the price of delivering the first complete path, rather than as a layer-only scaffold story with no requirement. -->
 

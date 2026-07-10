@@ -17,7 +17,7 @@ sources: ["02-prd.md", "04-design-doc.md"]
 | PRD requirements | R5 |
 | Size hint | S |
 | Depends on | story-1.1.md, story-1.3.md |
-| Board issue | PENDING (filled by /7-push-to-board) |
+| Board issue | https://github.com/jmanuelrosa/shrnk/issues/16 |
 
 ## User story
 

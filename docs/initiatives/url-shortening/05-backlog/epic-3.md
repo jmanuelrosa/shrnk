@@ -9,6 +9,8 @@ sources: ["02-prd.md", "04-design-doc.md"]
 
 # Epic 3: Self-hostable one-artifact distribution
 
+**Board issue:** https://github.com/jmanuelrosa/shrnk/issues/9
+
 ## Goal
 
 Ship the service as published, open-source artifacts a third party can run with no shrnk-operated backend, which is O2/KR2.1 (self-hosted instances running, `02-prd.md:28`) and the trust signal Bet 2 rests on: a single, easy-to-run instance (`docs/strategy/strategy.md:29`). The same shipped compose + Caddy artifacts carry the deployment-surface layer of the non-tracking proof, extending the R5 claim from "application-level" to the full documented deployment (`02-prd.md:60`).

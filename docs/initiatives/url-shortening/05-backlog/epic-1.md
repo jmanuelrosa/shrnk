@@ -9,6 +9,8 @@ sources: ["02-prd.md", "04-design-doc.md"]
 
 # Epic 1: Anonymous creation and faithful redirect
 
+**Board issue:** https://github.com/jmanuelrosa/shrnk/issues/7
+
 ## Goal
 
 Deliver the foundational paste-to-short flow that O1/KR1.1 (short links created, web + API, resolved at least once, `02-prd.md:27`) measures: a caller or a visitor can turn a long URL into a working short link with no account, and any client that opens that short link is redirected to the exact destination. This is the base every other bet depends on; nothing ships until it exists (`02-prd.md:15`).

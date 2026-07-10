@@ -9,6 +9,8 @@ sources: ["02-prd.md", "04-design-doc.md"]
 
 # Epic 4: Abuse posture (hosted R2 launch gate)
 
+**Board issue:** https://github.com/jmanuelrosa/shrnk/issues/10
+
 ## Goal
 
 Stand up the minimum abuse posture the PRD makes a hard gate before the hosted no-auth API (R2) ships (`02-prd.md:100`, `02-prd.md:107`). Every control is aggregate and non-identifying, matching the red-team resolution that only R5-compatible signals are permitted (`02-prd.md:100`): no per-creator or per-clicker identity is ever stored. This epic serves O1/KR1.1 by letting R2 launch safely rather than delivering a new creation capability.
